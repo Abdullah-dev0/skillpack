@@ -1,7 +1,6 @@
 #!/bin/sh
 # Usage: ./install.sh [claude|codex|cursor]   (default: claude)
 # Copies skills into ~/.<agent>/skills. Same-named skill folders are overwritten.
-# Claude only: plugins.json must be merged into ~/.claude/settings.json by hand.
 set -e
 target="${1:-claude}"
 case "$target" in claude|codex|cursor) ;; *) echo "unknown target: $target" >&2; exit 1 ;; esac

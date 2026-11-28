@@ -19,7 +19,7 @@ A portable set of agent skills in the `SKILL.md` format. Install it into Claude 
 | `principle-prove-it-works` | pstack | Checks the real artifact before a task is called done |
 | `unslop` | pstack | Rewrites text to remove AI writing patterns |
 
-Claude Code users also get `CLAUDE.md` (global writing rules that import `unslop`) and `plugins.json` (the `ponytail` plugin).
+Claude Code users also get `CLAUDE.md` (global writing rules that import `unslop`).
 
 ## Install (anyone)
 
@@ -51,7 +51,7 @@ cd skillpack
 
 Replace `claude` with `codex` or `cursor`. The script copies the skills into `~/.claude/skills`, `~/.codex/skills` or `~/.cursor/skills`. Restart the agent afterward.
 
-For Claude Code on Windows, the script also copies `CLAUDE.md` if you have none and merges `plugins.json` into `~/.claude/settings.json`. On macOS and Linux, copy those two keys by hand.
+For Claude Code, the script also copies `CLAUDE.md` if you have none.
 
 ### Option 3: copy by hand
 
